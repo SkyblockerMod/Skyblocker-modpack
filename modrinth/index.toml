@@ -67,6 +67,11 @@ hash = "c9a798bf5b3ca8cca8c5fcf07858c58a50604f34eb93a3298e0c4469984d4943"
 metafile = true
 
 [[files]]
+file = "mods/cull-fewer-leaves.pw.toml"
+hash = "474bd7ceeacb0f5584b51a61133525e47178ee97f170848990720f687c358d28"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "0cba2697685e109e46848d373db808035b856d0bcd3832aef6feb5984f759b41"
 metafile = true
@@ -122,6 +127,11 @@ hash = "9ffce57f86669cae56efc23d559c8c851ee07671a09b55ca48b4d74d109e2f33"
 metafile = true
 
 [[files]]
+file = "mods/obe.pw.toml"
+hash = "5116c8583ff0e8be8c5a45e988f9f8cfcf7fe0976e1ca1812735d2fe0e868af5"
+metafile = true
+
+[[files]]
 file = "mods/particle-core.pw.toml"
 hash = "9ea0819a767532799f8044b4bafd5195b7afd915d023d9a5672286292066e7b2"
 metafile = true
@@ -129,6 +139,11 @@ metafile = true
 [[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "a8927d934481213e83baed3b52afda31c5977c76cbf9647718405fb1406a939b"
+metafile = true
+
+[[files]]
+file = "mods/quick-pack.pw.toml"
+hash = "eefc18d145fba0915b3d5c799074a65065762142ded9c2ec9fd2b9f445e01bdf"
 metafile = true
 
 [[files]]
