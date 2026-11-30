@@ -1,12 +1,12 @@
 name = "Skyblocker Modpack"
 author = "Wohlhabend/LifeIsAParadox"
-version = "3.5.34"
+version = "3.5.35"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "fbcea682afcf1f34c583be464ffbf6d407dfbc360e68e9be3268f9e153471d7c"
+hash = "83d8ec88d772a1ba7db0235800e657a2863136ee1312474700cc93ed31734627"
 
 [versions]
 fabric = "0.19.5"
