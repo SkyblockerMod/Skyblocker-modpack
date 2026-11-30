@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/crash_assistant/config.toml"
+hash = "9786e20b4f4661bc05707f21215ae4355d33a14f5b89ab191ffa75be87f5a51e"
+
+[[files]]
 file = "config/modrinth.index.json"
 hash = "ff442ece2fb4540ebb6aef83239dbdf1631c895a70f33c208cd71425b78666dd"
 
@@ -55,6 +59,11 @@ metafile = true
 [[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "e9d106c5c9ba19c6ddbbbd3b0bd411812ceb6284d264620e5b169223d616d4de"
+metafile = true
+
+[[files]]
+file = "mods/crash-assistant.pw.toml"
+hash = "c9a798bf5b3ca8cca8c5fcf07858c58a50604f34eb93a3298e0c4469984d4943"
 metafile = true
 
 [[files]]
