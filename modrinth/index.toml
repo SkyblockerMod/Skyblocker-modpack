@@ -6,7 +6,7 @@ hash = "9786e20b4f4661bc05707f21215ae4355d33a14f5b89ab191ffa75be87f5a51e"
 
 [[files]]
 file = "config/modrinth.index.json"
-hash = "54bb909d7cd0ff49a3054db598e78c90f24eba5f3a6b3d156c7d741a90b0e751"
+hash = "ad5194fca10c0a1c0b0ec8d670564ebe67c28aed5455d9a7aeba4685ede77d7f"
 
 [[files]]
 file = "config/rpc-data.json"
@@ -14,7 +14,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/simple-modpack-update-checker.json"
-hash = "597f5270b1c826bc05a4b6f10c7bb062456b9413d0f515143b361d26f0fef4a6"
+hash = "a89383a9f4ae3a27f90be7a586e4ab226eb2510a97acdc9d89abcf6405a3f744"
 
 [[files]]
 file = "config/yosbr/config/aaron-mod.json"
