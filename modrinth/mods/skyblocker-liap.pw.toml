@@ -1,13 +1,13 @@
 name = "Skyblocker • Hypixel Skyblock"
-filename = "skyblocker-6.12.0-beta.2+26.2.jar"
+filename = "skyblocker-6.12.0-beta.3+26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/y6DuFGwJ/versions/IIt5Crse/skyblocker-6.12.0-beta.2%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/y6DuFGwJ/versions/NcQFWNZc/skyblocker-6.12.0-beta.3%2B26.3.jar"
 hash-format = "sha512"
-hash = "75a1767d234a0620ada104569c7c74c1ebcc950bafb49ba940fd90ba332cab1cc0a1a6480f47282b9f920f21cfdaf2f9e3533f321450acfc0455450170eb07c6"
+hash = "3511c2845b080788822f5f4028573c513004ccd9ce29c21ada98a15fb9b89e8da22c1d7b9ddae04ba685ecd91cdc672a67d0df32aafa9d026cec4acbe7604c5a"
 
 [update]
 [update.modrinth]
 mod-id = "y6DuFGwJ"
-version = "IIt5Crse"
+version = "NcQFWNZc"

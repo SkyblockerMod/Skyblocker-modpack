@@ -1,13 +1,13 @@
 name = "quick pack"
-filename = "quick-pack-fabric-1.5.2+26.2.jar"
+filename = "quick-pack-fabric-1.5.2+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/pSISfJ4O/versions/fBl1pT4R/quick-pack-fabric-1.5.2%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/pSISfJ4O/versions/yxxSBFPA/quick-pack-fabric-1.5.2%2B26.3.jar"
 hash-format = "sha512"
-hash = "efd4ca5f9645a3042b76a94e08d691ba04784d50a92f74b8cf89f36e02873d74ca295c23f909487d142b61cd52abff03f7678823324771a87e3c9c8c31f43f46"
+hash = "c2ed32f95b6c6fe092ffbdd132586ddcceaaed1efc233caa988c00c992c9cf8ffab81f07b26b964e8e1efff548e2619f3f49186e84a2578f31108d9f91c09f60"
 
 [update]
 [update.modrinth]
 mod-id = "pSISfJ4O"
-version = "fBl1pT4R"
+version = "yxxSBFPA"

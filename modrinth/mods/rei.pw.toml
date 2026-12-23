@@ -1,13 +1,13 @@
 name = "Roughly Enough Items (REI)"
-filename = "RoughlyEnoughItems-26.2.820.jar"
+filename = "RoughlyEnoughItems-26.3.825.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/nfn13YXA/versions/4o0NSIMj/RoughlyEnoughItems-26.2.820.jar"
+url = "https://cdn.modrinth.com/data/nfn13YXA/versions/z1eONSUZ/RoughlyEnoughItems-26.3.825.jar"
 hash-format = "sha512"
-hash = "4691c4a95fc949919bd80bd568e7b8e5fa67e1bd434584d4789e255157bda20e16862e905a26ab6d68f07bafcaa85aef26c7be09b3b9c25aca96affafdf3277d"
+hash = "c64969a2d7d0f98fd752514bcdb36f5d5920af8015ce1825875a50b062dbe715948462e11abdc19badec31c7fbf622dfff45883327494361ee7a762b34d805ad"
 
 [update]
 [update.modrinth]
 mod-id = "nfn13YXA"
-version = "4o0NSIMj"
+version = "z1eONSUZ"

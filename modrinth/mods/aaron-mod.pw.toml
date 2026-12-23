@@ -1,13 +1,13 @@
 name = "Aaron’s Mod"
-filename = "aaron-mod-3.1.1+26.2.jar"
+filename = "aaron-mod-3.2.0+26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/axe0DxiW/versions/vayZwBbH/aaron-mod-3.1.1%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/axe0DxiW/versions/CRPhv4f5/aaron-mod-3.2.0%2B26.3.jar"
 hash-format = "sha512"
-hash = "7eef93078064534782e710a2114d8672b29b816bd1954c1a0869dc6b75ef234f906ed880598920c74bfd956e84d3f6a122da0058db8ae9434964cedd84946508"
+hash = "417407cb19b4a136c4f5688dab4770fc9d77870fa7fa32797bbdd176f5088cc83857dd32cbbf76841fc752b8eb8848855ab1470f33dcf2cde98ef3343378a619"
 
 [update]
 [update.modrinth]
 mod-id = "axe0DxiW"
-version = "vayZwBbH"
+version = "CRPhv4f5"
